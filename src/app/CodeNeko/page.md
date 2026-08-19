@@ -27,5 +27,3 @@
 - **使用技術 / 框架**：Agno, Dango
 - **系統架構簡述**：基於 Dango 加上自訂指令
 - **相關 Repository 連結**：https://github.com/zhiro-labs/dango
-
-## 📝 備註 (暫無)

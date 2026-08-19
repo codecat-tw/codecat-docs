@@ -30,5 +30,3 @@
 - **使用技術 / 框架**：暫定為WOLF RPG Editor
 - **系統架構簡述**：引擎在處理 2D 橫向碰撞、動態腳本與低配備硬體相容性上表現極佳，能有效縮短前端開發時程、確保遊戲不當機 。
 - **相關 Repository 連結**：https://www.moddb.com/engines/wolf-rpg-editor
-
-## 備註 (暫無)
