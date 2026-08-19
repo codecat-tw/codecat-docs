@@ -14,9 +14,10 @@ export const metadata = {
 };
 
 const banner = (
-  <Banner storageKey="2026-01-01">
-    我們正在招募社群小編，聯繫我們了解細節 🎉
-  </Banner>
+  // <Banner storageKey="2026-01-01">
+  //   我們正在招募社群小編，聯繫我們了解細節 🎉
+  // </Banner>
+  <></>
 );
 const navbar = (
   <Navbar

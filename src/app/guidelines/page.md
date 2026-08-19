@@ -20,7 +20,7 @@
 ## 資料庫
 
 - PostgreSQL (生產環境)
-- Firstore (MongoDB 可用於 PoC)
+- Firestore (MongoDB 可用於 PoC)
 
 ## ORM
 
@@ -32,7 +32,7 @@
 
 ## 快取
 
-- Tanstack Qurey
+- Tanstack Query
 
 ## CSS
 
