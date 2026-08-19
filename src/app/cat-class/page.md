@@ -1,4 +1,4 @@
-# CatClass
+# CatClass 多功能課程平台
 
 > 開始使用：https://class.codecat.tw/
 

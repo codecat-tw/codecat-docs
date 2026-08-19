@@ -1,4 +1,4 @@
-# 程式貓科技週刊
+# 科技週刊
 
 > 開始使用：https://news.codecat.tw/
 

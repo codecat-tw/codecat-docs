@@ -1,4 +1,4 @@
-# Codecat AI 程式貓AI
+# Codecat AI 程式貓 AI
 
 > 開始使用：https://www.codecat.tw/chat
 

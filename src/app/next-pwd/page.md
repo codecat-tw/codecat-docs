@@ -1,4 +1,4 @@
-# next-pwd
+# Next Pwd
 
 簡單的 Next.js 密碼保護套件，只需配置兩個檔案即可保護你的網站。
 

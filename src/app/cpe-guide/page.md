@@ -1,4 +1,4 @@
-# CPE Guide
+# CPE Guide 大學程式能力檢定學習平台
 
 > 開始使用：https://cpe.guide
 
