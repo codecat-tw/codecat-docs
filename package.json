@@ -15,8 +15,8 @@
     "postbuild": "pagefind --site .next/server/app --output-path public/_pagefind"
   },
   "dependencies": {
-    "@next/third-parties": "^16.3.4",
-    "next": "^16.3.4",
+    "@next/third-parties": "^16.3.7",
+    "next": "^16.3.7",
     "nextra": "^4.6.1",
     "nextra-theme-docs": "^4.6.1",
     "react": "^19.3.0",
@@ -27,13 +27,13 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^24.13.4",
+    "@types/node": "^24.19.0",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.3.4",
+    "eslint-config-next": "^16.3.7",
     "pagefind": "^1.5.2",
-    "prettier": "^3.9.6",
+    "prettier": "^3.9.9",
     "prettier-plugin-tailwindcss": "^0.7.4",
     "tailwindcss": "^4.2.0",
     "typescript": "^5.9.3"
